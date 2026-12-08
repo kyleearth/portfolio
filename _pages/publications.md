@@ -75,7 +75,7 @@ peer_reviewed_count: "35+"
 
 - **Wang, Q.**, Ostadrahimi, S., Faghri, S., Baksh, M., Mauriello, M. L., & Barner, K. E. (2026). Political Stance Detection on X During the 2024 U.S. Election: A Comparative Study of Classical, Neural, and Transformer Models. *Social Network Analysis and Mining* (Springer Nature). DOI: [10.1007/s13278-026-01656-7](https://doi.org/10.1007/s13278-026-01656-7) · [\[Data\]](https://zenodo.org/records/23405772)
 
-- **Wang, Q.**, et al. (2026). “The Explanation Makes Sense”: An Empirical Study of LLM News Classification and Its Influence on Human Judgment. *ACM Transactions on Social Computing (TSC)* (To Appear) · [arXiv:2602.19690](https://arxiv.org/abs/2602.19690) · [\[Data\]](https://zenodo.org/records/22865164)
+- **Wang, Q.**, et al. (2026). “The Explanation Makes Sense”: An Empirical Study of LLM News Classification and Its Influence on Human Judgment. *ACM Transactions on Social Computing (TSC)*. DOI: [10.1145/3873966](https://doi.org/10.1145/3873966) · [\[Data\]](https://zenodo.org/records/22865164)
 
 - **Wang, Q.**, Erqsous, M., Barner, K. E., & Mauriello, M. L. (2025) LATA: A Pilot Study on LLM-Assisted Thematic Analysis of Online Social Network Data Generation Experiences. *Proceedings of the ACM on Human-Computer Interaction, 9*(2), 1–28. Presented at *CSCW*. DOI: [10.1145/3711022](https://doi.org/10.1145/3711022) · [\[PDF\]]({{ '/files/publications/2025-cscw-lata/lata-llm-assisted-thematic-analysis_cscw2025_paper.pdf' | relative_url }}) [\[Slides\]]({{ '/files/publications/2025-cscw-lata/lata-llm-assisted-thematic-analysis_cscw2025_slides.pdf' | relative_url }})
 
